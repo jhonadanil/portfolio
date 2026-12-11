@@ -23,8 +23,8 @@
 /* Tema claro: blanco puro, negro y grises, estilo editorial minimalista (ref. Reboot). */
 :root[data-theme="light"] {
   color-scheme: light;
-  --background: #ffffff; --foreground: #0b0b0f; --card: #0000000a; --muted: #0000000a;
-  --muted-foreground: #6b6b73; --primary: #0b0b0f; --primary-foreground: #ffffff;
+  --background: #f5f5f7; --foreground: #17171c; --card: #0000000a; --muted: #0000000a;
+  --muted-foreground: #6b6b73; --primary: #17171c; --primary-foreground: #f5f5f7;
   --border: #0000001a; --raised: #00000014; --rec: #c0344f; --warn: #9a6b00; --ok: #2f7d3b;
   --selection: #0b0b0f26;
   --shadow-overlay: 0 30px 60px -28px #0b0b0f40, 0 6px 18px -10px #0b0b0f26;
@@ -232,7 +232,7 @@ h2 { font-size: clamp(2rem, 4.6vw, 3.4rem); }
 
 /* ===== Estructura común (claro y oscuro comparten estilo) ===== */
 :root { --soft: #6c7086; --frame: #11111b; }
-:root[data-theme="light"] { --soft: #b5b5bb; --frame: #e6e7ea; }
+:root[data-theme="light"] { --soft: #b5b5bb; --frame: #e1e1e6; }
 html { background: var(--frame); }
 body { margin: clamp(0px, 1.6vw, 22px); border-radius: 28px; }
 .top { border-radius: 28px 28px 0 0; }
@@ -244,3 +244,4 @@ body { margin: clamp(0px, 1.6vw, 22px); border-radius: 28px; }
 .hero h1 { color: var(--soft); }
 .hero h1 em { color: var(--foreground); }
 :root[data-theme="light"] .thumb, :root[data-theme="light"] .ai-img, :root[data-theme="light"] .videos img { opacity: 1; }
+

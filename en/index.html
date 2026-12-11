@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jhonatan · Software development</title>
+<meta name="description" content="Software developer. Web apps, desktop programs and audio plugins.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2317191F'/%3E%3Ctext x='32' y='45' font-family='sans-serif' font-size='38' font-weight='700' text-anchor='middle' fill='%23A78BFA'%3EJ%3C/text%3E%3C/svg%3E">
+<link rel="alternate" hreflang="es" href="../index.html">
+<link rel="stylesheet" href="../style.css">
+<script>
+  // Apply the saved theme before painting, to avoid a flash.
+  let t = null; try { t = localStorage.getItem("theme"); } catch (e) {}
+  document.documentElement.dataset.theme = t || "light";
+</script>
+</head>
+<body>
+<a class="skip" href="#proyectos">Skip to content</a>
+
+<header class="top">
+  <a class="brand" href="#inicio">Jhonatan<span>.</span></a>
+  <nav class="top-nav" aria-label="Main">
+    <a href="#proyectos">Projects</a>
+    <a href="#ia">AI</a>
+    <a href="#canal">YouTube</a>
+    <a href="../index.html" lang="es" hreflang="es" title="Versión en español">ES</a>
+    <button class="theme" id="theme" type="button" aria-label="Switch between light and dark theme">
+      <svg class="i-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+      <svg class="i-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+    <a class="nav-cta" href="#contacto">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="inicio">
+    <div class="hero-text">
+    <h1>I build software <em>and work with AI.</em></h1>
+    <p class="lead">Software developer. I build web apps, desktop programs and audio plugins, and I ship them: everything you see here works.</p>
+    <div class="cta">
+      <a class="btn btn-primary" href="#proyectos">See projects</a>
+      <a class="btn btn-ghost" href="https://github.com/jhonadanil" target="_blank" rel="noopener">GitHub ↗</a>
+      <a class="btn btn-ghost" href="../Jhonatan-CV-en.pdf" download>Download CV ↓</a>
+    </div>
+    </div>
+    <figure class="portrait">
+      <img src="../media/jhonatan.jpg" alt="Portrait of Jhonatan" width="800" height="1066" fetchpriority="high">
+    </figure>
+  </section>
+
+  <section class="work" id="proyectos">
+    <div class="work-head">
+      <h2>Projects</h2>
+      <p class="sec-lead">My own work, start to finish: I design it, code it and ship it.</p>
+    </div>
+    <dl class="rows">
+      <div class="row">
+        <dt>Riff Studio<small class="s-ok">● Beta released</small></dt>
+        <dd>
+          <img class="thumb" src="../media/riff-studio.jpg" alt="Riff Studio in its dark theme, with guitar, bass, drums and vocal tracks" width="720" height="330" loading="lazy">
+          <div class="body">
+          <p>Desktop DAW built for rock: amps, pedals and drums included and free. Audio engine in Rust and VST3 plugin hosting.</p>
+          <ul><li>Rust</li><li>Tauri</li><li>React</li><li>TypeScript</li></ul>
+          <a class="go" href="https://jhonadanil.github.io/riff-studio/" target="_blank" rel="noopener">Open ↗</a>
+        </div>
+        </dd>
+      </div>
+      <div class="row">
+        <dt>Riff Plugins<small class="s-wip">● In development</small></dt>
+        <dd>
+          <img class="thumb" src="../media/riff-plugins.jpg" alt="Riff Rig: guitar pedals and amp as a plugin" width="720" height="220" loading="lazy">
+          <div class="body">
+          <p>A collection of VST3 and CLAP plugins: amps, pedals and a tuner, with custom DSP (tubes, filters, oversampling) and a full chain in a single plugin.</p>
+          <ul><li>Rust</li><li>DSP</li><li>VST3</li><li>CLAP</li></ul>
+          <a class="go" href="https://github.com/jhonadanil" target="_blank" rel="noopener">View on GitHub ↗</a>
+        </div>
+        </dd>
+      </div>
+      <div class="row">
+        <dt>Mewdoro<small class="s-ok">● Released</small></dt>
+        <dd>
+          <img class="thumb" src="../media/mewdoro.jpg" alt="Mewdoro: tasks, Pomodoro and routine tracking" width="720" height="476" loading="lazy">
+          <div class="body">
+          <p>Notion-style notes, a code editor, tasks, routines with tracking, a calendar and a Pomodoro timer in a single web app. Cloud accounts and offline mode. Interface in Spanish.</p>
+          <ul><li>React</li><li>TypeScript</li><li>Firebase</li></ul>
+          <a class="go" href="https://mewdoro.web.app/" target="_blank" rel="noopener">Open ↗</a>
+        </div>
+        </dd>
+      </div>
+      <div class="row">
+        <dt>Cozzy Room<small class="s-wip">● In development</small></dt>
+        <dd>
+          <img class="thumb" src="../media/cozzy-room.jpg" alt="Isometric sketch of a room for Cozzy Room" width="720" height="406" loading="lazy">
+          <div class="body">
+          <p>A Unity video game made as a team with a 3D artist.</p>
+          <ul><li>Unity</li><li>C#</li><li>Teamwork</li></ul>
+          <a class="go" href="https://github.com/jhonadanil/cozzy-room" target="_blank" rel="noopener">View on GitHub ↗</a>
+        </div>
+        </dd>
+      </div>
+    </dl>
+  </section>
+
+  <section class="ai" id="ia">
+    <h2>Artificial intelligence</h2>
+    <p class="sec-lead">What I know about AI I've practiced in projects: machine learning and neural networks.</p>
+    <ul class="ai-list">
+      <li>
+        <img class="ai-img" src="../media/ia-ml-template.jpg" alt="Scatter plot from the clustering module of ML Template" width="720" height="232" loading="lazy">
+        <h3><a href="https://github.com/jhonadanil/Data-Science-Template" target="_blank" rel="noopener">ML Template ↗</a></h3>
+        <p>A data science project template with four modules: regression, classification, clustering and anomaly detection. Each has EDA, feature selection, modeling, and training and prediction scripts.</p>
+        <span>Python · scikit-learn · Jupyter</span>
+      </li>
+      <li>
+        <img class="ai-img" src="../media/ia-web-predict.jpg" alt="ML Lab form for estimating a house price" width="720" height="232" loading="lazy">
+        <h3><a href="https://github.com/jhonadanil/ML-Lab" target="_blank" rel="noopener">ML Lab ↗</a></h3>
+        <p>A web app that predicts house prices with an already trained regression model (FastAPI and React). I am turning it into ML Lab: interactive pages to understand classic machine learning.</p>
+        <span>FastAPI · React · Vite</span>
+      </li>
+      <li>
+        <img class="ai-img" src="../media/ia-deep-learning.jpg" alt="MNIST digits used in the deep learning notebooks" width="720" height="232" loading="lazy">
+        <h3><a href="https://github.com/jhonadanil/DL-Notebooks" target="_blank" rel="noopener">DL Labs ↗</a></h3>
+        <p>Notebooks on neural networks, CNNs, RNNs, GANs, autoencoders and transformers, using MNIST and CIFAR-10. I am turning them into DL Labs: interactive experiments.</p>
+        <span>TensorFlow · Keras</span>
+      </li>
+    </ul>
+  </section>
+
+  <section class="channel" id="canal">
+    <h2>My YouTube channel</h2>
+    <ul class="videos">
+      <li>
+        <a href="https://www.youtube.com/watch?v=S7vsGdgT6Ug" target="_blank" rel="noopener">
+          <img src="https://i.ytimg.com/vi/S7vsGdgT6Ug/mqdefault.jpg" alt="" width="320" height="180" loading="lazy">
+          <strong>Así edité este video usando Claude (in Spanish)</strong>
+        </a>
+      </li>
+    </ul>
+    <div class="cta"><a class="btn btn-primary" id="yt" href="https://www.youtube.com/@jhonalab" target="_blank" rel="noopener">See the channel ↗</a></div>
+  </section>
+
+  <section class="contact" id="contacto">
+    <h2>Contact</h2>
+    <p class="sec-lead">Write to me by email, or find me on GitHub and YouTube.</p>
+    <ul class="links">
+      <li><a class="link-card" href="mailto:danilhcuckjhonatan@gmail.com">
+        <span class="lc-ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18v12H3z"/><path d="m3 7 9 6 9-6"/></svg></span>
+        <span class="lc-text"><small>Email</small><strong>danilhcuckjhonatan@gmail.com</strong></span>
+        <span class="lc-arrow" aria-hidden="true">↗</span>
+      </a></li>
+      <li><a class="link-card" href="https://github.com/jhonadanil" target="_blank" rel="noopener">
+        <span class="lc-ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></span>
+        <span class="lc-text"><small>GitHub</small><strong>jhonadanil</strong></span>
+        <span class="lc-arrow" aria-hidden="true">↗</span>
+      </a></li>
+      <li><a class="link-card" href="https://www.youtube.com/@jhonalab" target="_blank" rel="noopener">
+        <span class="lc-ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 5 3-5 3z"/></svg></span>
+        <span class="lc-text"><small>YouTube</small><strong>@jhonalab</strong></span>
+        <span class="lc-arrow" aria-hidden="true">↗</span>
+      </a></li>
+    </ul>
+  </section>
+</main>
+
+<footer class="foot">
+  <span>© 2026 Jhonatan</span>
+  <a href="https://github.com/jhonadanil" target="_blank" rel="noopener">GitHub</a>
+</footer>
+
+<script src="../script.js"></script>
+</body>
+</html>
